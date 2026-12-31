@@ -1,0 +1,5 @@
+brand,device,codename,type,version,url
+Google,Pixel 8,shiba,Fastboot,All versions,https://developers.google.com/android/images#shiba
+Google,Pixel 8,shiba,Recovery,All versions,https://developers.google.com/android/ota#shiba
+Google,Pixel 7,panther,Fastboot,All versions,https://developers.google.com/android/images#panther
+Google,Pixel 7,panther,Recovery,All versions,https://developers.google.com/android/ota#panther
